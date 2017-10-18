@@ -1,3 +1,3 @@
 Welcome to the getLogs wiki!
 
-![](getLogs.png)
+![](https://github.com/valdemarpavesi/getLogs/blob/master/getLogs.png)
